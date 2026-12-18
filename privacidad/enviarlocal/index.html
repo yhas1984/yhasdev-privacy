@@ -40,8 +40,10 @@
 
   <h2>3. Permisos</h2>
   <ul>
-    <li><strong>Red y estado de Wi-Fi:</strong> Se utiliza únicamente para la conexión local entre los dos móviles y para mantener la transferencia en la red Wi-Fi local.</li>
-    <li><strong>Solo conexión local:</strong> La app utiliza el permiso de red/estado de Wi-Fi para la conexión local. Los archivos no pasan por servidores del desarrollador.</li>
+    <li><strong>Red e Internet (solo red local):</strong> La app usa el permiso de Internet únicamente para abrir un servidor local en tu Wi-Fi y conectar directamente con el otro móvil. No envía datos a servidores del desarrollador ni a Internet.</li>
+    <li><strong>Estado de red y Wi-Fi:</strong> Sirve para detectar la dirección IPv4 de la red Wi-Fi local, mostrar el aviso de red de confianza y mantener la transferencia mientras la sala está abierta.</li>
+    <li><strong>Acceso a red local (Android 17 o superior):</strong> En Android 17 la app pide el permiso de acceso a red local para crear la sala o conectar con el otro móvil. Si lo deniegas, no se inicia ninguna transferencia y se muestra un aviso.</li>
+    <li><strong>Sin cifrado: usa una red de confianza:</strong> La transferencia viaja directamente por tu red Wi-Fi local sin cifrado adicional. Úsala solo en una red Wi-Fi de confianza y entre dos móviles Android con EnviarLocal instalada; el código de la sala protege el acceso a los archivos ofrecidos.</li>
   </ul>
 
   <h2>4. Conservación</h2>
@@ -62,7 +64,7 @@
     <h2 id="en-title">Privacy policy (English summary)</h2>
     <p><em>Last updated: 18 December 2026. Application: EnviarLocal (com.yhasdev.enviarlocal).</em></p>
     <p>EnviarLocal transfers files directly between two phones connected to the same local Wi-Fi network. You choose which files to send and which device receives them. Transfers do not go through the developer's servers, and we do not collect personal data or store file contents.</p>
-    <p>The app uses only network/Wi-Fi state permission for the local connection between devices. Received files are saved on the receiving device; no copies are kept on developer servers.</p>
+    <p>The app uses Internet permission only to open a local server on your Wi-Fi and connect directly to the other phone; it also uses network/Wi-Fi state and, on Android 17+, local network access permission. Data never goes to developer servers or the internet. Transfers are not additionally encrypted, so use only a trusted Wi-Fi network with another phone that has EnviarLocal installed. Received files are saved on the receiving device; no copies are kept on developer servers.</p>
     <p>Data controller: YHAS Dev, Valencia (Spain). Contact: <a href="mailto:ymiydev@gmail.com">ymiydev@gmail.com</a>. If you email us, we will use your email address and the information you include only to answer your request. You may exercise your rights of access, rectification, erasure, restriction, portability and objection by email, or lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>). This app is intended for adults (18+) and is not directed at children. Changes to this policy will be published on this page with a new date.</p>
   </section>
 
